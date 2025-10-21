@@ -1,0 +1,17 @@
+﻿global using Solution.Api.Configurations;
+global using Microsoft.EntityFrameworkCore;
+global using Google;
+global using Solution.DataBase;
+global using Microsoft.AspNetCore.Mvc;
+global using Solution.Core.Interfaces;
+global using Solution.Core.Models.Keys;
+global using ErrorOr;
+global using Microsoft.AspNetCore.Mvc.ModelBinding;
+global using Solution.Core.Models;
+global using Solution.Services;
+global using FluentValidation;
+global using FluentValidation.AspNetCore;
+global using Solution.Services;
+global using Solution.Validations.Interceptors;
+global using Solution.Core.Models;
+global using System.ComponentModel.DataAnnotations;

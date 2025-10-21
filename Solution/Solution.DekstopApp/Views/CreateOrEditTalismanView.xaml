@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:sf="clr-namespace:Syncfusion.Maui.Toolkit.TextInputLayout;assembly=Syncfusion.Maui.Toolkit"
+             xmlns:viewModels="clr-namespace:Solution.DesktopApp.ViewModels"
+             xmlns:validator="clr-namespace:Solution.Validations;assembly=Solution.Validations"
+             xmlns:models="clr-namespace:Solution.Core.Models;assembly=Solution.Core"
+             xmlns:behaviors="clr-namespace:Solution.DesktopApp.Behaviors"
+             xmlns:editors="clr-namespace:Syncfusion.Maui.Toolkit.NumericEntry;assembly=Syncfusion.Maui.Toolkit"
+             x:Class="Solution.DesktopApp.Views.CreateOrEditTalismanView"
+             x:Name="this"
+             x:DataType="viewModels:CreateOrEditTalismanViewModel">
+
+    <ContentPage.Behaviors>
+        <toolkit:EventToCommandBehavior Command="{Binding AppearingCommand}" EventName="Appearing"/>
+        <toolkit:EventToCommandBehavior Command="{Binding DisappearingCommand}" EventName="Disappearing" />
+    </ContentPage.Behaviors>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+
+        <StackLayout Orientation="Vertical" Grid.Column="1">
+            <Label Text="{Binding Name}" Style="{StaticResource PageTitle}"/>
+            <sf:SfTextInputLayout Hint="Name"
+                                ContainerType="Outlined"
+                                OutlineCornerRadius="8"
+                                ErrorText="{Binding ValidationResult, Converter={StaticResource ValidationResultToErrorMessagesConverter}, ConverterParameter={x:Static validator:TalismanValidator.NameProperty}}"
+                                HasError="{Binding ValidationResult, Converter={StaticResource ValidationResultToHasErrorConverter}, ConverterParameter={x:Static validator:TalismanValidator.NameProperty}}">
+                <Entry Text="{Binding Name}">
+                    <Entry.Behaviors>
+                        <toolkit:EventToCommandBehavior EventName="TextChanged" Command="{Binding ValidateCommand}" CommandParameter="{x:Static validator:TalismanValidator.NameProperty}"/>
+                    </Entry.Behaviors>
+                </Entry>
+            </sf:SfTextInputLayout>
+
+            <sf:SfTextInputLayout Hint="Cost"
+                                  ContainerType="Outlined"
+                                  OutlineCornerRadius="8"
+                                  ErrorText="{Binding ValidationResult, Converter={StaticResource ValidationResultToErrorMessagesConverter}, ConverterParameter={x:Static validator:TalismanValidator.CostProperty}}"
+                                  HasError="{Binding ValidationResult, Converter={StaticResource ValidationResultToHasErrorConverter}, ConverterParameter={x:Static validator:TalismanValidator.CostProperty}}">
+                <Picker ItemsSource="{Binding Costs}"
+                        ItemDisplayBinding="{Binding Amount}"
+                        SelectedItem="{Binding SelectedCost}">
+                    <Picker.Behaviors>
+                        <toolkit:EventToCommandBehavior
+                                 EventName="SelectedIndexChanged"
+                                 BindingContext="{Binding Source={x:Reference this}, Path=BindingContext}"
+                                 Command="{Binding ValidateCommand}"
+                                 CommandParameter="{x:Static validator:TalismanValidator.CostProperty}"/>
+                    </Picker.Behaviors>
+                </Picker>
+            </sf:SfTextInputLayout>
+
+        </StackLayout>
+        <StackLayout Style="{StaticResource FormLineContainer}" Grid.Column="1">
+            <Button Text="Submit" Command="{Binding SubmitCommand}" WidthRequest="250"/>
+        </StackLayout>
+    </Grid>
+</ContentPage>

@@ -98,3 +98,8 @@ hazi/Solution.DesktopApp/obj
 hazi/Solution.PdfGenerator/obj
 hazi/Solution.Services/obj
 hazi/Validations/obj
+Solution/Solution.Core/obj
+Solution/Solution.DekstopApp/obj
+Solution/Solution.Services/obj
+Solution/Solution.Validations/obj
+Solution/Solution.DekstopApp/bin

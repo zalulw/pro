@@ -11,7 +11,7 @@
                TextColor="WhiteSmoke" FontSize="Title" FontAttributes="Bold" 
                HorizontalTextAlignment="Center" 
                Margin="0,20,0,20"/>
-        <Image Source="motorcycle.png" Aspect="AspectFit" Margin="100"/>
+        <Image Source="ring.png" Aspect="AspectFit" Margin="100"/>
     </Grid>
 
 </ContentPage>

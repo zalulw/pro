@@ -4,13 +4,13 @@
              xmlns:viewModel="clr-namespace:Solution.DesktopApp.ViewModels"
              x:DataType="viewModel:MainViewModel"
              x:Class="Solution.DesktopApp.Views.MainView"
-             BackgroundColor="Black"
-             Title="MainView">
+             BackgroundColor="Black">
+
     <Grid VerticalOptions="Center" HorizontalOptions="Center">
-        <Label Text="Charm Data Base"
-           TextColor="WhiteSmoke" FontSize="Title" FontAttributes="Bold" 
-           HorizontalTextAlignment="Center" 
-           Margin="0,20,0,20"/>
+        <Label Text="Talisman Data Base"
+               TextColor="WhiteSmoke" FontSize="Title" FontAttributes="Bold" 
+               HorizontalTextAlignment="Center" 
+               Margin="0,20,0,20"/>
         <Image Source="motorcycle.png" Aspect="AspectFit" Margin="100"/>
     </Grid>
 

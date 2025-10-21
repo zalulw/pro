@@ -5,8 +5,8 @@ public partial class AppShellViewModel
 {
     public IAsyncRelayCommand ExitCommand => new AsyncRelayCommand(OnExitAsync);
 
-    public IAsyncRelayCommand AddNewCharmCommand => new AsyncRelayCommand(OnAddNewTalismanAsync);
-    public IAsyncRelayCommand ListAllCharmsCommand => new AsyncRelayCommand(OnListAllTalismansAsync);
+    public IAsyncRelayCommand AddNewTalismanCommand => new AsyncRelayCommand(OnAddNewTalismanAsync);
+    public IAsyncRelayCommand ListAllTalismansCommand => new AsyncRelayCommand(OnListAllTalismansAsync);
 
 
     private async Task OnExitAsync() => Application.Current.Quit();

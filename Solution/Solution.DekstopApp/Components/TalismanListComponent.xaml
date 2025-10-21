@@ -18,24 +18,24 @@
             </Grid.ColumnDefinitions>
 
             <Label Grid.Column="1"
-               Text="{Binding Talisman.Name, Source={x:Reference this}}" 
-               HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
+                   Text="{Binding Talisman.Name, Source={x:Reference this}}" 
+                   HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
             <Label Grid.Column="2"
-               Text="{Binding Talisman.Cost.Amount, Source={x:Reference this}}" 
-               HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
+                   Text="{Binding Talisman.Cost.Amount, Source={x:Reference this}}" 
+                   HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
             <ImageButton Grid.Column="7"
-                     Source="{AppThemeBinding Light=edit_dark.png, Dark=edit_light.png}"
-                     Command="{Binding EditCommand, Source={x:Reference this}}"
-                     HorizontalOptions="End" VerticalOptions="Center" 
-                     BackgroundColor="Transparent"
-                     WidthRequest="25" HeightRequest="25"/>
+                         Source="{AppThemeBinding Light=edit_dark.png, Dark=edit_light.png}"
+                         Command="{Binding EditCommand, Source={x:Reference this}}"
+                         HorizontalOptions="End" VerticalOptions="Center" 
+                         BackgroundColor="Transparent"
+                         WidthRequest="25" HeightRequest="25"/>
             <ImageButton Grid.Column="8"
-                     Source="{AppThemeBinding Light=delete_dark.png, Dark=delete_light.png}"
-                     Command="{Binding DeleteCommand, Source={x:Reference this}}"
-                     CommandParameter="{Binding Talisman.Id, Source={x:Reference this}}"
-                     HorizontalOptions="End" VerticalOptions="Center" 
-                     BackgroundColor="Transparent"
-                     WidthRequest="25" HeightRequest="25"/>
+                         Source="{AppThemeBinding Light=delete_dark.png, Dark=delete_light.png}"
+                         Command="{Binding DeleteCommand, Source={x:Reference this}}"
+                         CommandParameter="{Binding Talisman.Id, Source={x:Reference this}}"
+                         HorizontalOptions="End" VerticalOptions="Center" 
+                         BackgroundColor="Transparent"
+                         WidthRequest="25" HeightRequest="25"/>
         </Grid>
     </Border>
 </ContentPage>

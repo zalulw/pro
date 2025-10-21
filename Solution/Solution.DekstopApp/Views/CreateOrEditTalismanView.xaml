@@ -6,7 +6,6 @@
              xmlns:viewModels="clr-namespace:Solution.DesktopApp.ViewModels"
              xmlns:validator="clr-namespace:Solution.Validations;assembly=Solution.Validations"
              xmlns:models="clr-namespace:Solution.Core.Models;assembly=Solution.Core"
-             xmlns:behaviors="clr-namespace:Solution.DesktopApp.Behaviors"
              xmlns:editors="clr-namespace:Syncfusion.Maui.Toolkit.NumericEntry;assembly=Syncfusion.Maui.Toolkit"
              x:Class="Solution.DesktopApp.Views.CreateOrEditTalismanView"
              x:Name="this"

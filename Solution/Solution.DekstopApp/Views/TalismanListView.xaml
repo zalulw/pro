@@ -8,6 +8,7 @@
              xmlns:models="clr-namespace:Solution.Core.Models;assembly=Solution.Core"
              x:DataType="viewModels:TalismanListViewModel"
              x:Name="this">
+
     <ContentPage.Behaviors>
         <toolkit:EventToCommandBehavior Command="{Binding AppearingCommand}" EventName="Appearing" BindingContext="{Binding Source={x:Reference this}, Path=BindingContext}"/>
         <toolkit:EventToCommandBehavior Command="{Binding DisappearingCommand}" EventName="Disappearing" BindingContext="{Binding Source={x:Reference this}, Path=BindingContext}"/>
@@ -20,14 +21,14 @@
         </Grid.RowDefinitions>
 
         <Label Grid.Row="0"
-              Text="TALISMANS"
-              Style="{x:StaticResource PageTitle}" />
+               Text="TalismanS"
+               Style="{x:StaticResource PageTitle}" />
 
         <ScrollView Grid.Row="1">
             <CollectionView ItemsSource="{Binding Talismans}" Margin="50,0,50,0">
                 <CollectionView.Header>
                     <Grid BackgroundColor="{AppThemeBinding Light=Black, Dark=WhiteSmoke}"
-                         Padding="10,0,10,0">
+                          Padding="10,0,10,0">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*" />
                             <ColumnDefinition Width="*" />
@@ -41,13 +42,13 @@
                         </Grid.ColumnDefinitions>
 
                         <Label Grid.Column="0"
-                              Text="Name"
-                              HorizontalTextAlignment="Center"
-                              Style="{x:StaticResource TableHeader}" />
+                               Text="Name"
+                               HorizontalTextAlignment="Center"
+                               Style="{x:StaticResource TableHeader}" />
                         <Label Grid.Column="1"
-                              Text="Cost"
-                              HorizontalTextAlignment="Center"
-                              Style="{x:StaticResource TableHeader}" />
+                               Text="Cost"
+                               HorizontalTextAlignment="Center"
+                               Style="{x:StaticResource TableHeader}" />
                     </Grid>
                 </CollectionView.Header>
                 <CollectionView.ItemsLayout>
@@ -56,13 +57,13 @@
                 <CollectionView.ItemTemplate>
                     <DataTemplate x:DataType="models:TalismanModel">
                         <components:TalismanListComponent Talisman="{Binding .}"
-                                                           DeleteCommand="{Binding Source={RelativeSource AncestorType={x:Type viewModels:TalismanListViewModel}}, Path=DeleteCommand}"
-                                                           CommandParameter="{Binding Id}"/>
+                                                            DeleteCommand="{Binding Source={RelativeSource AncestorType={x:Type viewModels:TalismanListViewModel}}, Path=DeleteCommand}"
+                                                            CommandParameter="{Binding Id}"/>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
                 <CollectionView.Footer>
                     <FlexLayout JustifyContent="SpaceBetween" Direction="Row"
-                               Margin="0,20">
+                                Margin="0,20">
                         <Button Text="Previous page" Command="{Binding PreviousPageCommand}" />
                         <Button Text="Next page" Command="{Binding NextPageCommand}" />
                     </FlexLayout>

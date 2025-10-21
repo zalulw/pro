@@ -3,7 +3,7 @@
 namespace Solution.DesktopApp.ViewModels;
 
 [ObservableObject]
-public partial class TalismanListViewModel(ITalismanService talismanService)
+public partial class TalismanListViewModel(ITalismanService TalismanService)
 {
     #region life cycle commands
     public IAsyncRelayCommand AppearingCommand => new AsyncRelayCommand(OnAppearingAsync);
@@ -58,7 +58,7 @@ public partial class TalismanListViewModel(ITalismanService talismanService)
     {
         isLoading = true;
 
-        var result = await talismanService.GetPagedAsync(page);
+        var result = await TalismanService.GetPagedAsync(page);
 
         if (result.IsError)
         {
@@ -66,7 +66,7 @@ public partial class TalismanListViewModel(ITalismanService talismanService)
             return;
         }
 
-        Talismans = new ObservableCollection<TalismanModel>(result.Value.Items);
+        talismans = new ObservableCollection<TalismanModel>(result.Value.Items);
         numberOfTalismansInDb = result.Value.Count;
 
         hasNextPage = numberOfTalismansInDb - (page * 10) > 0;
@@ -78,15 +78,15 @@ public partial class TalismanListViewModel(ITalismanService talismanService)
 
     private async Task OnDeleteAsync(int id)
     {
-        var result = await talismanService.DeleteAsync(id);
+        var result = await TalismanService.DeleteAsync(id);
 
         var message = result.IsError ? result.FirstError.Description : "Talisman deleted.";
         var title = result.IsError ? "Error" : "Information";
 
         if (!result.IsError)
         {
-            var talisman = talismans.SingleOrDefault(x => x.Id == id);
-            talismans.Remove(talisman);
+            var Talisman = talismans.SingleOrDefault(x => x.Id == id);
+            talismans.Remove(Talisman);
 
             if (talismans.Count == 0)
             {

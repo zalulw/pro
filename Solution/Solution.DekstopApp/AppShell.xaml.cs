@@ -1,22 +1,26 @@
-﻿namespace Solution.DesktopApp;
-
-public partial class AppShell : Shell
+﻿namespace Solution.DekstopApp
 {
-    public AppShellViewModel ViewModel => this.BindingContext as AppShellViewModel;
-
-    public AppShell(AppShellViewModel viewModel)
+    public partial class AppShell : Shell
     {
-        this.BindingContext = viewModel;
+        public AppShellViewModel ViewModel => this.BindingContext as AppShellViewModel;
 
-        InitializeComponent();
+        public AppShell(AppShellViewModel viewModel)
+        {
+            this.BindingContext = viewModel;
+            InitializeComponent();
+            ConfigureShellNavigation();
+        }
+        public AppShell()
+        {
+            InitializeComponent();
+        }
 
-        ConfigureShellNavigation();
-    }
-
-    private static void ConfigureShellNavigation()
-    {
-        Routing.RegisterRoute(MainView.Name, typeof(MainView));
-        Routing.RegisterRoute(TalismanListView.Name, typeof(TalismanListView));
-        Routing.RegisterRoute(CreateOrEditTalismanView.Name, typeof(CreateOrEditTalismanView));
+        private static void ConfigureShellNavigation()
+        {
+            Routing.RegisterRoute(TalismanListView.Name, typeof(TalismanListView));
+            Routing.RegisterRoute(CreateOrEditTalismanView.Name, typeof(CreateOrEditTalismanView));
+            Routing.RegisterRoute(MainView.Name, typeof(MainView));
+        }
     }
 }
+

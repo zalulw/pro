@@ -2,9 +2,9 @@
 
 public static class ConfigureDI
 {
-    public static MauiAppBuilder UseDIConfiguration(this MauiAppBuilder builder)
-    {
-        builder.Services.AddTransient<MainViewModel>();
+	public static MauiAppBuilder UseDIConfiguration(this MauiAppBuilder builder)
+	{
+		builder.Services.AddTransient<MainViewModel>();
         builder.Services.AddTransient<TalismanListViewModel>();
         builder.Services.AddTransient<CreateOrEditTalismanViewModel>();
 
@@ -12,7 +12,8 @@ public static class ConfigureDI
         builder.Services.AddTransient<TalismanListView>();
         builder.Services.AddTransient<CreateOrEditTalismanView>();
 
+        builder.Services.AddTransient<ITalismanService, TalismanService>();
 
         return builder;
-    }
+	}
 }

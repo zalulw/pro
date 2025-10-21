@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Solution.Database")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+834df34fb00a684cd14f0847af340ca5cb964aa8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Solution.Database")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Solution.Database")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

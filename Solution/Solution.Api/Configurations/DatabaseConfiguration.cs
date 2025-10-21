@@ -8,12 +8,7 @@ public static class DatabaseConfiguration
 
         builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseLazyLoadingProxies()
-                   .UseSqlServer(connectionString, options =>
-                   {
-                       options.MigrationsAssembly(Solution.Database.AssemblyReference.Assembly);
-                       options.EnableRetryOnFailure();
-                       options.CommandTimeout(300);
-                   }));
+                   .UseSqlServer(connectionString, b => b.MigrationsAssembly("Solution.Api")));
 
         builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 

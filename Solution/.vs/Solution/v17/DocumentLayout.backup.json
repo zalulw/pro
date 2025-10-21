@@ -1,74 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\",
+  "WorkspaceRootPath": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\solution.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\solution.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Migrations\\20251021221146_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Solution.Api\\Migrations\\20251021221146_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDB39D92-5F30-48C9-89E3-4A739FD3BE10}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB39D92-5F30-48C9-89E3-4A739FD3BE10}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{DDB39D92-5F30-48C9-89E3-4A739FD3BE10}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.api\\configurations\\diconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB39D92-5F30-48C9-89E3-4A739FD3BE10}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\diconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\configurations\\loadappsettingsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\loadappsettingsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\configurations\\fluentvalidationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\fluentvalidationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\viewmodels\\talismanlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\viewmodels\\talismanlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\configurations\\diconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\diconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\components\\talismanlistcomponent.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\components\\talismanlistcomponent.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\controllers\\talismancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\controllers\\talismancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\components\\talismanlistcomponent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\components\\talismanlistcomponent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\globalimports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\globalimports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\globalimports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\globalimports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A836339E-61C0-4706-823B-37C881C8F234}|Solution.Api\\Solution.Api.csproj|solutionrelative:solution.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\views\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\views\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\solution.dekstopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\solution.dekstopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\views\\createoredittalismanview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\views\\createoredittalismanview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\talisman\\solution\\solution.dekstopapp\\views\\createoredittalismanview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A31F9C07-A54E-4BB2-94B3-1B52223E2551}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\views\\createoredittalismanview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|c:\\users\\06zal\\onedrive\\asztali g\u00E9p\\pro\\solution\\solution.dekstopapp\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C880988B-E2B7-45D6-BCC0-527232A77478}|Solution.DekstopApp\\Solution.DekstopApp.csproj|solutionrelative:solution.dekstopapp\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,7 +58,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 15,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -102,223 +82,158 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Program.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Program.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Program.cs",
-              "RelativeToolTip": "Solution.Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "20251021221146_init.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Migrations\\20251021221146_init.cs",
+              "RelativeDocumentMoniker": "Solution.Api\\Migrations\\20251021221146_init.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Migrations\\20251021221146_init.cs",
+              "RelativeToolTip": "Solution.Api\\Migrations\\20251021221146_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:40:11.066Z",
+              "WhenOpened": "2025-10-21T22:11:47.034Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "Solution.Api\\appsettings.json",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\appsettings.json",
-              "RelativeToolTip": "Solution.Api\\appsettings.json",
+              "Title": "DIConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Configurations\\DIConfigurations.cs",
+              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\DIConfigurations.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Configurations\\DIConfigurations.cs",
+              "RelativeToolTip": "Solution.Api\\Configurations\\DIConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:10:32.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\DatabaseConfiguration.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeToolTip": "Solution.Api\\Configurations\\DatabaseConfiguration.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-21T20:40:00.761Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:10:29.563Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "LoadAppSettingsConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\LoadAppSettingsConfiguration.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\LoadAppSettingsConfiguration.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\LoadAppSettingsConfiguration.cs",
-              "RelativeToolTip": "Solution.Api\\Configurations\\LoadAppSettingsConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:39:49.281Z",
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\AppShell.xaml",
+              "RelativeToolTip": "Solution.DekstopApp\\AppShell.xaml",
+              "ViewState": "AgIAABEAAAAAAAAAAAASwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T22:08:50.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "FluentValidationConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\FluentValidationConfiguration.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\FluentValidationConfiguration.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\FluentValidationConfiguration.cs",
-              "RelativeToolTip": "Solution.Api\\Configurations\\FluentValidationConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Title": "TalismanListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\ViewModels\\TalismanListViewModel.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\ViewModels\\TalismanListViewModel.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\ViewModels\\TalismanListViewModel.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\ViewModels\\TalismanListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:39:34.071Z",
+              "WhenOpened": "2025-10-21T22:07:24.382Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "DIConfigurations.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\DIConfigurations.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\DIConfigurations.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\DIConfigurations.cs",
-              "RelativeToolTip": "Solution.Api\\Configurations\\DIConfigurations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:39:09.257Z",
+              "WhenOpened": "2025-10-21T22:06:00.722Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "DatabaseConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\DatabaseConfiguration.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Configurations\\DatabaseConfiguration.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Configurations\\DatabaseConfiguration.cs",
-              "RelativeToolTip": "Solution.Api\\Configurations\\DatabaseConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Title": "TalismanListComponent.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Components\\TalismanListComponent.xaml.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\Components\\TalismanListComponent.xaml.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Components\\TalismanListComponent.xaml.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\Components\\TalismanListComponent.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:38:54.936Z",
+              "WhenOpened": "2025-10-21T22:02:26.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TalismanListComponent.xaml",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Components\\TalismanListComponent.xaml",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\Components\\TalismanListComponent.xaml",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\Components\\TalismanListComponent.xaml",
+              "RelativeToolTip": "Solution.DekstopApp\\Components\\TalismanListComponent.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T22:01:52.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "GlobalImports.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\GlobalImports.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\GlobalImports.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\GlobalImports.cs",
-              "RelativeToolTip": "Solution.Api\\GlobalImports.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\GlobalImports.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\GlobalImports.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\GlobalImports.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\GlobalImports.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:37:42.566Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "TalismanController.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Controllers\\TalismanController.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Controllers\\TalismanController.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Controllers\\TalismanController.cs",
-              "RelativeToolTip": "Solution.Api\\Controllers\\TalismanController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:36:49.003Z",
+              "WhenOpened": "2025-10-21T22:01:36.201Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "BaseController.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Controllers\\BaseController.cs",
-              "RelativeDocumentMoniker": "Solution.Api\\Controllers\\BaseController.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Controllers\\BaseController.cs",
-              "RelativeToolTip": "Solution.Api\\Controllers\\BaseController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\MauiProgram.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:36:10.988Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Solution.Api\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Solution.Api\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-21T20:35:46.759Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Solution.Api",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Solution.Api.csproj",
-              "RelativeDocumentMoniker": "Solution.Api\\Solution.Api.csproj",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.Api\\Solution.Api.csproj",
-              "RelativeToolTip": "Solution.Api\\Solution.Api.csproj",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-21T20:35:30.603Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\GlobalUsings.cs",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\GlobalUsings.cs",
-              "RelativeToolTip": "Solution.DekstopApp\\GlobalUsings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:33:13.649Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MainView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\MainView.xaml.cs",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\Views\\MainView.xaml.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\MainView.xaml.cs",
-              "RelativeToolTip": "Solution.DekstopApp\\Views\\MainView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:29:14.344Z",
+              "WhenOpened": "2025-10-21T21:58:03.232Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "MainView.xaml",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\MainView.xaml",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\Views\\MainView.xaml",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\MainView.xaml",
-              "RelativeToolTip": "Solution.DekstopApp\\Views\\MainView.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-21T20:29:09.848Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Solution.DekstopApp",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Solution.DekstopApp.csproj",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\Solution.DekstopApp.csproj",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Solution.DekstopApp.csproj",
-              "RelativeToolTip": "Solution.DekstopApp\\Solution.DekstopApp.csproj",
+              "Title": "ExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\ExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\ExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\ExceptionHandler.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\ExceptionHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-21T20:23:36.329Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CreateOrEditTalismanView.xaml",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml",
-              "RelativeToolTip": "Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-21T20:23:06.577Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CreateOrEditTalismanView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml.cs",
-              "RelativeDocumentMoniker": "Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml.cs",
-              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\talisman\\Solution\\Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml.cs",
-              "RelativeToolTip": "Solution.DekstopApp\\Views\\CreateOrEditTalismanView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:22:17.469Z",
+              "WhenOpened": "2025-10-21T21:57:45.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Solution.DekstopApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\06zal\\OneDrive\\Asztali g\u00E9p\\pro\\Solution\\Solution.DekstopApp\\App.xaml.cs",
+              "RelativeToolTip": "Solution.DekstopApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:50:39.068Z",
               "EditorCaption": ""
             }
           ]

@@ -2,8 +2,8 @@
 
 public static class ConfigureSQLServer
 {
-    public static MauiAppBuilder UseMsSqlServer(this MauiAppBuilder builder)
-    {
+	public static MauiAppBuilder UseMsSqlServer(this MauiAppBuilder builder)
+	{
         var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 
         builder.Services.AddDbContext<AppDbContext>(options =>
@@ -15,6 +15,6 @@ public static class ConfigureSQLServer
                        options.CommandTimeout(300);
                    }));
 
-        return builder;
-    }
+		return builder;
+	}
 }

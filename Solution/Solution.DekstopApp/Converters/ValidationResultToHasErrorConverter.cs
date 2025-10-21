@@ -10,7 +10,7 @@ internal class ValidationResultToHasErrorConverter : IValueConverter
             return null;
         }
 
-        if (validationResult.IsValid)
+        if(validationResult.IsValid)
         {
             return false;
         }

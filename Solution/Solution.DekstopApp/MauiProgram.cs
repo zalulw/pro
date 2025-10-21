@@ -1,5 +1,7 @@
 ﻿
 
+using Solution.DekstopApp;
+
 namespace Solution.DesktopApp;
 
 public static class MauiProgram
@@ -15,9 +17,7 @@ public static class MauiProgram
                .ConfigureSyncfusionCore()
                .ConfigureSyncfusionToolkit()
                .UseMauiCommunityToolkitMarkup()
-               .UseFontConfiguration()
                .UseAppConfigurations()
-               .UseAppSettingsMapping()
                .UseDIConfiguration()
                .UseMsSqlServer();
 
